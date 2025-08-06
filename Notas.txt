@@ -1,0 +1,3 @@
+pip install streamlit pymupdf4llm pandas
+cd "C:\Users\Admin\ECOIA\5_Streamlit"
+streamlit run app.py
